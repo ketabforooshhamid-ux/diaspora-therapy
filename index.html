@@ -1,0 +1,924 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="روان‌درمانی تخصصی فرسودگی پس از مهاجرت برای متخصصان و پژوهشگران فارسی‌زبان خارج از کشور؛ مبتنی بر بار آلوستاتیک، کارکرد شناختی-بدنی و روان‌پویشی کوتاه‌مدت فشرده (ISTDP).">
+<title>روان‌درمانی تخصصی فرسودگی پس از مهاجرت</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light dark;
+  --ff-sans: "Vazirmatn", -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, sans-serif;
+  --sp-xs: 4px;
+  --sp-s: 8px;
+  --sp-m: 12px;
+  --sp-l: 16px;
+  --sp-xl: 20px;
+  --sp-2xl: 28px;
+  --r-sm: 12px;
+  --r-well: 18px;
+  --r-l: 22px;
+  --r-card: 30px;
+  --r-pill: 9999px;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Calm Slate Clinical Palette */
+  --slate: #3b6275;
+  --slate-dark: #2c4c5c;
+  --slate-tint: #eef3f5;
+  --bronze: #9a7852;
+  --bronze-tint: #f6f2ec;
+
+  --surface: #f7f9fa;
+  --surface-bright: #ffffff;
+  --surface-dim: #edf1f3;
+  --on-surface: #182228;
+  --on-surface-variant: rgba(24, 34, 40, 0.66);
+  --on-surface-low: rgba(24, 34, 40, 0.09);
+  --stroke: rgba(24, 34, 40, 0.14);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --slate: #7ca8bd;
+    --slate-dark: #98bed0;
+    --slate-tint: #1b2830;
+    --bronze: #c7a57e;
+    --bronze-tint: #28221b;
+
+    --surface: #111619;
+    --surface-bright: #192126;
+    --surface-dim: #212b31;
+    --on-surface: #edf2f4;
+    --on-surface-variant: rgba(237, 242, 244, 0.68);
+    --on-surface-low: rgba(237, 242, 244, 0.11);
+    --stroke: rgba(237, 242, 244, 0.16);
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { max-width: 100%; overflow-x: clip; }
+figure { margin: 0; }
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--on-surface);
+  font: 400 16px/1.75 var(--ff-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+main.lumi-root {
+  --page-px: 18px;
+  width: 100%;
+  max-width: 720px;
+  margin-inline: auto;
+  padding: 56px var(--page-px) 64px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 32px;
+  container-type: inline-size;
+  container-name: lumi;
+}
+@media (min-width: 560px) {
+  main.lumi-root {
+    --page-px: 26px;
+    padding: 72px var(--page-px) 72px;
+    gap: 36px;
+  }
+}
+
+main.lumi-root > section,
+main.lumi-root > header,
+main.lumi-root > footer {
+  width: 100%;
+  min-width: 0;
+}
+
+/* Typography */
+h1 {
+  font-size: 27px;
+  line-height: 1.42;
+  font-weight: 600;
+  color: var(--on-surface);
+  margin: 0 0 12px;
+  text-wrap: balance;
+}
+@media (min-width: 560px) {
+  h1 { font-size: 32px; line-height: 1.38; }
+}
+h2 {
+  font-size: 21px;
+  line-height: 1.45;
+  font-weight: 600;
+  color: var(--on-surface);
+  margin: 0 0 12px;
+  text-wrap: balance;
+}
+h3 {
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 600;
+  color: var(--on-surface);
+  margin: 0 0 6px;
+}
+p, ul, ol { margin: 0 0 12px; }
+p:last-child, ul:last-child, ol:last-child { margin-bottom: 0; }
+li { margin: 0 0 6px; }
+strong, b { font-weight: 600; }
+.tnum { font-variant-numeric: tabular-nums; }
+.muted { color: var(--on-surface-variant); }
+.small { font-size: 13.5px; line-height: 1.68; }
+
+a.text-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-color: var(--slate);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.28em;
+}
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--slate);
+  outline-offset: 3px;
+}
+
+/* Header / Hero */
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--slate);
+  background: var(--slate-tint);
+  padding: 5px 13px;
+  border-radius: var(--r-pill);
+  margin-bottom: 16px;
+}
+.hero-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--bronze);
+  flex-shrink: 0;
+}
+.intro {
+  font-size: 16.5px;
+  line-height: 1.8;
+  color: var(--on-surface-variant);
+  margin: 0 0 22px;
+}
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--slate);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+  padding: 13px 24px;
+  border-radius: var(--r-pill);
+  transition: background-color 150ms var(--ease);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .cta-btn {
+    background: #3b6275;
+    color: #ffffff;
+  }
+}
+.cta-btn:hover {
+  background: #2c4c5c;
+}
+.cta-note {
+  font-size: 13px;
+  color: var(--on-surface-variant);
+  margin: 10px 0 0;
+}
+
+/* KPI Strip */
+.facts {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 22px;
+}
+@container lumi (max-width: 460px) {
+  .facts { grid-template-columns: 1fr; }
+}
+.fact {
+  background: var(--surface-bright);
+  border-radius: var(--r-well);
+  padding: 14px 16px;
+  min-width: 0;
+}
+.fact b {
+  display: block;
+  font-size: 20px;
+  line-height: 1.35;
+  font-weight: 600;
+  color: var(--slate);
+  font-variant-numeric: tabular-nums;
+}
+.fact span {
+  display: block;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--on-surface-variant);
+  margin-top: 2px;
+}
+
+/* Cards */
+.lumi-card {
+  width: 100%;
+  background: var(--surface-bright);
+  border-radius: var(--r-card);
+  padding: 24px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+@container lumi (max-width: 440px) {
+  .lumi-card {
+    border-radius: 22px;
+    padding: 20px 16px;
+    gap: 14px;
+  }
+}
+
+.item-stack {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.item {
+  width: 100%;
+  background: var(--surface-bright);
+  border-radius: var(--r-l);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 500;
+  padding: 2px 10px;
+  border-radius: var(--r-pill);
+  background: var(--slate-tint);
+  color: var(--slate);
+}
+.tag--bronze {
+  background: var(--bronze-tint);
+  color: var(--bronze);
+}
+
+/* Callout */
+.callout {
+  width: 100%;
+  background: var(--bronze-tint);
+  border-radius: var(--r-well);
+  padding: 14px 18px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--on-surface);
+}
+.callout--slate {
+  background: var(--slate-tint);
+}
+.callout-title {
+  font-weight: 600;
+  color: var(--bronze);
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+.callout--slate .callout-title {
+  color: var(--slate);
+}
+
+/* Clean hairlines list */
+.hairline-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+.hairline-list li {
+  padding: 12px 0;
+  margin: 0;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.hairline-list li + li {
+  border-top: 1px solid var(--on-surface-low);
+}
+.bullet-mark {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--bronze);
+  margin-top: 9px;
+  flex-shrink: 0;
+}
+.bullet-mark--slate { background: var(--slate); }
+
+/* 3-Axis Cards */
+.axis-grid {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.axis-meta {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--on-surface-variant);
+  padding-top: 8px;
+  border-top: 1px solid var(--on-surface-low);
+}
+
+/* Diagram Box */
+.diagram-wrap {
+  width: 100%;
+  background: var(--surface-bright);
+  border-radius: var(--r-l);
+  padding: 18px 16px;
+}
+.diagram-cap {
+  font-size: 13px;
+  color: var(--on-surface-variant);
+  margin-top: 10px;
+}
+svg.cycle-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Self-Check List */
+.check-axis {
+  padding: 14px 0;
+}
+.check-axis + .check-axis {
+  border-top: 1px solid var(--on-surface-low);
+}
+.check-axis-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+.check-axis-title {
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--on-surface);
+}
+.check-pts {
+  font-size: 13px;
+  color: var(--slate);
+  font-weight: 500;
+  white-space: nowrap;
+}
+.check-items {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.68;
+  color: var(--on-surface-variant);
+}
+.check-items li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0 0 6px;
+}
+.check-box {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1.5px solid var(--slate);
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+.score-guide {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid var(--on-surface-low);
+}
+@container lumi (max-width: 460px) {
+  .score-guide { grid-template-columns: 1fr; }
+}
+.score-tier {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--on-surface-variant);
+}
+.score-tier b {
+  display: block;
+  color: var(--on-surface);
+  font-size: 13.5px;
+  margin-bottom: 2px;
+}
+
+/* Open Uncontained Pricing Table */
+.pan-container {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-inline-start: 0;
+  margin-inline-end: calc(-1 * var(--page-px));
+  width: calc(100% + var(--page-px));
+  max-width: calc(100% + var(--page-px));
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 14px;
+  line-height: 1.6;
+}
+th, td {
+  text-align: right;
+  padding: 12px 12px;
+  vertical-align: top;
+}
+th:first-child, td:first-child { padding-inline-start: 0; }
+th:last-child, td:last-child { padding-inline-end: var(--page-px); }
+th {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--on-surface-variant);
+  border-bottom: 1.5px solid var(--stroke);
+  white-space: nowrap;
+}
+td { border-top: 1px solid var(--on-surface-low); }
+tbody tr:first-child td { border-top: 0; }
+td:first-child { font-weight: 600; color: var(--on-surface); }
+.price-ltr {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: var(--slate);
+  white-space: nowrap;
+}
+
+/* FAQ Accordion */
+details.lumi-fold {
+  border-top: 1px solid var(--on-surface-low);
+}
+details.lumi-fold:first-child { border-top: 0; }
+details.lumi-fold > summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 48px;
+  padding: 10px 0;
+  font-size: 15.5px;
+  font-weight: 500;
+  color: var(--on-surface);
+}
+details.lumi-fold > summary::-webkit-details-marker { display: none; }
+details.lumi-fold .chev {
+  color: var(--slate);
+  transition: transform 160ms var(--ease);
+  flex-shrink: 0;
+}
+details.lumi-fold[open] > summary .chev { transform: rotate(180deg); }
+.fold-body {
+  padding: 0 0 14px;
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--on-surface-variant);
+}
+
+/* Final CTA */
+.final-cta {
+  width: 100%;
+  background: var(--surface-bright);
+  border-radius: var(--r-card);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Sources */
+.sources {
+  padding-inline-start: 20px;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--on-surface-variant);
+}
+.sources li { margin-bottom: 6px; }
+.ltr-cite {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline;
+}
+
+footer.page-foot {
+  border-top: 1px solid var(--on-surface-low);
+  padding-top: 18px;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--on-surface-variant);
+}
+</style>
+</head>
+<body>
+<main class="lumi-root">
+
+  <!-- 1. HERO -->
+  <header>
+    <div class="hero-tag">
+      <span class="hero-dot" aria-hidden="true"></span>
+      <span>ویژه متخصصان، مهندسان و پژوهشگران فارسی‌زبان خارج از کشور</span>
+    </div>
+    <h1>روان‌درمانی تخصصی فرسودگی پس از مهاجرت</h1>
+    <p class="intro">
+      بررسی بالینی <strong>بار آلوستاتیک</strong>، <strong>احساس گناه بازمانده</strong> و <strong>افت کارکرد شناختی-بدنی</strong> در مهاجران ۶ ماه تا ۴ سال پس از جابه‌جایی؛ با رویکرد روان‌پویشی کوتاه‌مدت فشرده (ISTDP) و بدون برچسب‌زنی زودهنگام.
+    </p>
+    <div class="cta-row">
+      <a class="cta-btn" href="https://vaghtyar.com/hamidhmk/رواندرمانی-خارج-از-ایران" target="_blank" rel="noopener noreferrer">
+        <span>رزرو جلسه غربالگری رایگان (۱۵ دقیقه)</span>
+        <span aria-hidden="true">&larr;</span>
+      </a>
+    </div>
+    <p class="cta-note">تأیید دستی ظرفیت · امکان استفاده از نام مستعار در فرم اولیه · برگزاری آنلاین روی Google Meet</p>
+
+    <div class="facts">
+      <div class="fact">
+        <b>۲۵ تا ۳۸</b>
+        <span>بازه سنی هدف (۶ ماه تا ۴ سال پس از مهاجرت)</span>
+      </div>
+      <div class="fact">
+        <b>۵ مراجع</b>
+        <span>سقف ظرفیت فعال برای حفظ کیفیت مداخله</span>
+      </div>
+      <div class="fact">
+        <b>زبان اول (L1)</b>
+        <span>پردازش هیجانی بدون اتلاف انرژی ترجمه ذهنی</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. PROBLEM RECOGNITION -->
+  <section aria-labelledby="sec-problem">
+    <h2 id="sec-problem">چرا این وضعیت لزوماً «افسردگی» نیست؟</h2>
+    <p class="muted">
+      بسیاری از متخصصان پس از مهاجرت، وقتی افت تمرکز یا کرختی را تجربه می‌کنند، آن را به «تنبلی» یا برچسب سریع «افسردگی» تقلیل می‌دهند. در عمل، آن‌چه غالباً دیده می‌شود <strong>فرسایش سیستم تنظیم خودکار (Allostatic Load)</strong> و دفاع‌های روانی در برابر فشار مزمن است:
+    </p>
+    <div class="lumi-card">
+      <ul class="hairline-list">
+        <li>
+          <span class="bullet-mark" aria-hidden="true"></span>
+          <span><strong>اختلال کارکرد اجرایی (Executive Dysfunction):</strong> افت حافظه کاری، دشواری در شروع تسک‌های تحلیلی و نیاز به انرژی بسیار بیشتر برای کارهایی که پیش‌تر روتین بودند.</span>
+        </li>
+        <li>
+          <span class="bullet-mark" aria-hidden="true"></span>
+          <span><strong>خواب غیرترمیم‌کننده:</strong> بیدارشدن با احساس خستگی باقی‌مانده، به‌رغم ساعت خواب ظاهراً کافی، همراه با هوشیاری بیش‌ازحد شبانه.</span>
+        </li>
+        <li>
+          <span class="bullet-mark" aria-hidden="true"></span>
+          <span><strong>افت HRV و افزایش ضربان قلب استراحت:</strong> الگویی که در داده‌های پوشیدنی (Wearables) اغلب به‌صورت افت تغییرپذیری ضربان قلب و بالاماندن برانگیختگی سمپاتیک دیده می‌شود.</span>
+        </li>
+        <li>
+          <span class="bullet-mark" aria-hidden="true"></span>
+          <span><strong>توقف ورزش و افت فعالیت روزمره:</strong> کاهش تدریجی گام‌های روزانه و کنار گذاشتن تمرین بدنی، نه از سر بی‌ارادگی، بلکه به‌دلیل تخلیه ذخیره بازیابی بدن.</span>
+        </li>
+        <li>
+          <span class="bullet-mark" aria-hidden="true"></span>
+          <span><strong>فلج تصمیم‌گیری و بی‌تفاوتی دفاعی:</strong> تعویق تصمیم‌های شغلی یا فردی مهم، همراه با نوعی «بی‌حسی کنترل‌شده» در برابر اخبار و پیوندهای گذشته.</span>
+        </li>
+      </ul>
+    </div>
+
+    <figure class="diagram-wrap" style="margin-top: 14px;" aria-label="چرخه بار آلوستاتیک پس از مهاجرت">
+      <svg class="cycle-svg" viewBox="0 0 680 116" role="img" aria-labelledby="cycle-title">
+        <title id="cycle-title">چرخه تبدیل فشار مزمن مهاجرت به انسداد تصمیم و بی‌حسی دفاعی</title>
+        <defs>
+          <marker id="arrow-rtl" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 10 0 L 0 5 L 10 10 z" fill="#9a7852"/>
+          </marker>
+        </defs>
+        <!-- RTL order: right to left -->
+        <rect x="520" y="20" width="148" height="72" rx="14" fill="#eef3f5" stroke="#3b6275" stroke-width="1.2"/>
+        <text x="594" y="49" text-anchor="middle" font-family="Vazirmatn, sans-serif" font-size="13.5" font-weight="600" fill="#182228">فشار مزمن مهاجرت</text>
+        <text x="594" y="71" text-anchor="middle" font-family="Vazirmatn, sans-serif" font-size="12.5" fill="#3b6275">سوگ مبهم و تعلیق</text>
+
+        <line x1="516" y1="56" x2="496" y2="56" stroke="#9a7852" stroke-width="2" marker-end="url(#arrow-rtl)"/>
+
+        <rect x="348" y="20" width="144" height="72" rx="14" fill="#eef3f5" stroke="#3b6275" stroke-width="1.2"/>
+        <text x="420" y="49" text-anchor="middle" font-family="Vazirmatn, sans-serif" font-size="13.5" font-weight="600" fill="#182228">خواب و افت HRV</text>
+        <text x="420" y="71" text-anchor="middle" font-family="Vazirmatn, sans-serif" font-size="12.5" fill="#3b6275">تنش سیستم خودکار</text>
+
+        <line x1="344" y1="56" x2="324" y2="56" stroke="#9a7852" stroke-width="2" marker-end="url(#arrow-rtl)"/>
+
+        <rect x="176" y="20" width="144" height="72" rx="14" fill="#eef3f5" stroke="#3b6275" stroke-width="1.2"/>
+        <text x="248" y="49" text-anchor="middle" font-family="Vazirmatn, sans-serif" font-size="13.5" font-weight="600" fill="#182228">افت کنترل اجرایی</text>
+        <text x="248" y="71" text-anchor="middle" font-family="Vazirmatn, sans-serif" font-size="12.5" fill="#3b6275">فشار بر DLPFC</text>
+
+        <line x1="172" y1="56" x2="152" y2="56" stroke="#9a7852" stroke-width="2" marker-end="url(#arrow-rtl)"/>
+
+        <rect x="12" y="20" width="136" height="72" rx="14" fill="#f6f2ec" stroke="#9a7852" stroke-width="1.2"/>
+        <text x="80" y="49" text-anchor="middle" font-family="Vazirmatn, sans-serif" font-size="13.5" font-weight="600" fill="#182228">انسداد تصمیم</text>
+        <text x="80" y="71" text-anchor="middle" font-family="Vazirmatn, sans-serif" font-size="12.5" fill="#9a7852">بی‌تفاوتی دفاعی</text>
+      </svg>
+      <figcaption class="diagram-cap">مدل مفهومی مسیر فرسایش شناختی-بدنی در فشار طولانی‌مدت (الگوبرداری مفهومی از ادبیات بار آلوستاتیک و کارکرد اجرایی؛ غیرتشخیصی).</figcaption>
+    </figure>
+  </section>
+
+  <!-- 3. 3-AXIS CLINICAL FRAMEWORK -->
+  <section aria-labelledby="sec-framework">
+    <h2 id="sec-framework">چارچوب بالینی سه‌محوری و شواهد پژوهشی</h2>
+    <p class="muted">
+      مداخله روی سه لایه هم‌زمان تنظیم می‌شود و صرفاً بر ادبیات تأییدشده همراه با بیان شفاف محدودیت‌های جمعیتی و روش‌شناختی استوار است:
+    </p>
+    <div class="axis-grid">
+      <article class="item">
+        <span class="tag">محور ۱ · شناختی-بدنی</span>
+        <h3>بار آلوستاتیک، کارکرد اجرایی و نشانگرهای فیزیولوژیک</h3>
+        <p class="small">
+          پژوهش <strong>Pihlaja et al. (2022)</strong> فرسودگی شغلی را با ضعف کارکردهای اجرایی، افزایش میانگین ضربان قلب، افت HRV در بیداری و کاهش فعالیت بدنی روزانه مرتبط می‌داند. در حوزه مهاجرت، <strong>Kaestner et al. (2009)</strong>، <strong>Bingham et al. (2016)</strong> و <strong>Murray et al. (2021)</strong> مکانیسم تجمع «بار آلوستاتیک» را در پی مواجهه طولانی با استرس مهاجرت بررسی کرده‌اند.
+        </p>
+        <p class="axis-meta">
+          <strong>محدودیت روش‌شناختی:</strong> نمونه Pihlaja معلمان بوده‌اند (شواهد اولیه و همبستگی)؛ مطالعات Kaestner (مهاجران مکزیکی) و Bingham (۲۳۸ مهاجر آفریقایی در آمریکا) و Murray (نسل‌های مهاجر در آمریکا) روی جمعیت‌های غیرفارسی‌زبان انجام شده‌اند و تعمیم مستقیم به متخصصان ۲۵–۳۸ ساله نیازمند احتیاط بالینی است.
+        </p>
+      </article>
+
+      <article class="item">
+        <span class="tag tag--bronze">محور ۲ · سوگ مبهم و تعارض درونی</span>
+        <h3>احساس گناه بازمانده، تعلیق هویت و دفاع‌های روانی</h3>
+        <p class="small">
+          دوری هم‌زمان از بافت زندگی پیشین و ابهام در تعلق به محیط جدید، به شکل «سوگ مبهم» (Ambiguous Loss) تجربه می‌شود؛ مفهومی که <strong>AL-Hamad et al. (2025)</strong> آن را در تحلیل مفهومی مهاجران صورت‌بندی کرده‌اند. در لایه نظری، این تعارض با مفهوم اضطراب وجودی و اراده در <strong>Rollo May (1969)</strong> و چارچوب رشد طول عمر در <strong>Laura E. Berk</strong> بازخوانی می‌شود.
+        </p>
+        <p class="axis-meta">
+          <strong>محدودیت روش‌شناختی:</strong> مقاله AL-Hamad (2025) یک تحلیل مفهومی متمرکز بر مهاجران سالمند است، نه کارآزمایی بالینی روی جوانان. متن Rollo May (1969) چارچوب نظری کلاسیک است و برخی ارجاعات شناختی کتاب Berk (مانند Erickson/Miller) نیز بر نمونه‌های سالمند استوارند.
+        </p>
+      </article>
+
+      <article class="item">
+        <span class="tag">محور ۳ · دسترسی و زبان اول (L1)</span>
+        <h3>روان‌درمانی به زبان مادری و کاهش موانع استفاده از خدمات</h3>
+        <p class="small">
+          مرور سیستماتیک <strong>Derr (2016)</strong> روی ۶۲ مطالعه نشان می‌دهد هزینه، زبان، بی‌اعتمادی و تفاوت در مفهوم‌سازی سلامت روان از اصلی‌ترین موانع مراجعه مهاجران است. مرور دامنه‌ای <strong>Hyndych et al. (2025)</strong> بر اهمیت انطباق فرهنگی مداخلات و پژوهش <strong>Zipper-Weber (2025)</strong> بر این نکته تأکید دارد که درمان به زبان مادری (L1) صرفاً ابزار دسترسی نیست، بلکه خودِ زبان مکانیسم تغییر است.
+        </p>
+        <p class="axis-meta">
+          <strong>محدودیت روش‌شناختی:</strong> Derr (2016) داده‌های پیش از ۲۰۱۵ آمریکا را جمع‌بندی می‌کند؛ Hyndych (2025) یک مرور دامنه‌ای (Scoping Review) است؛ و مطالعه Zipper-Weber (2025) بر پناهندگان با رویکرد انسان‌مدار انجام شده و به‌صراحت ریسک «همانندسازی افراطی» (Over-identification) در کار با زبان مادری را یادآوری می‌کند.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4. MIGRATION BURNOUT CHECK -->
+  <section aria-labelledby="sec-check">
+    <h2 id="sec-check">ارزیابی ۲ دقیقه‌ای فرسودگی مهاجرت (۴ محور)</h2>
+    <p class="muted">
+      اگر در ۲ هفته گذشته هر مورد را به‌طور مداوم تجربه کرده‌اید، برای خودتان ۱ امتیاز در نظر بگیرید (حداکثر ۱۲ امتیاز):
+    </p>
+
+    <div class="lumi-card">
+      <div class="check-axis">
+        <div class="check-axis-head">
+          <span class="check-axis-title">۱. محور بدنی و بازیابی</span>
+          <span class="check-pts tnum">۰ تا ۳ امتیاز</span>
+        </div>
+        <ul class="check-items">
+          <li><span class="check-box" aria-hidden="true"></span><span>بیدارشدن با خستگی باقی‌مانده، حتی پس از خواب ظاهراً کافی</span></li>
+          <li><span class="check-box" aria-hidden="true"></span><span>افت محسوس HRV یا افزایش ضربان قلب استراحت نسبت به خط پایه شخصی</span></li>
+          <li><span class="check-box" aria-hidden="true"></span><span>توقف یا کاهش شدید ورزش و فعالیت بدنی روزانه طی ماه اخیر</span></li>
+        </ul>
+      </div>
+
+      <div class="check-axis">
+        <div class="check-axis-head">
+          <span class="check-axis-title">۲. محور شناختی و اجرایی</span>
+          <span class="check-pts tnum">۰ تا ۳ امتیاز</span>
+        </div>
+        <ul class="check-items">
+          <li><span class="check-box" aria-hidden="true"></span><span>دشواری در شروع یا تکمیل کارهای عمیق (Deep Work) و تحلیلی</span></li>
+          <li><span class="check-box" aria-hidden="true"></span><span>تعویق مکرر تصمیم‌های مهم شغلی، مالی یا اقامتی</span></li>
+          <li><span class="check-box" aria-hidden="true"></span><span>افت تمرکز در جلسات به زبان دوم و افزایش خستگی ذهنی پس از مکالمات کاری</span></li>
+        </ul>
+      </div>
+
+      <div class="check-axis">
+        <div class="check-axis-head">
+          <span class="check-axis-title">۳. محور هیجانی و دفاعی</span>
+          <span class="check-pts tnum">۰ تا ۳ امتیاز</span>
+        </div>
+        <ul class="check-items">
+          <li><span class="check-box" aria-hidden="true"></span><span>احساس گناه از پیشرفت، آسایش یا داشتن فرصت در مقایسه با نزدیکان</span></li>
+          <li><span class="check-box" aria-hidden="true"></span><span>بی‌تفاوتی دفاعی یا کرختی در واکنش به خبرها و رویدادهای شخصی</span></li>
+          <li><span class="check-box" aria-hidden="true"></span><span>تشدید خودسرزنشی یا احساس مداوم «کافی نبودن» به‌رغم عملکرد حرفه‌ای قابل قبول</span></li>
+        </ul>
+      </div>
+
+      <div class="check-axis">
+        <div class="check-axis-head">
+          <span class="check-axis-title">۴. محور پیوند و هویت</span>
+          <span class="check-pts tnum">۰ تا ۳ امتیاز</span>
+        </div>
+        <ul class="check-items">
+          <li><span class="check-box" aria-hidden="true"></span><span>احساس فاصله‌گرفتن هم‌زمان از محیط جدید و شبکه اجتماعی گذشته</span></li>
+          <li><span class="check-box" aria-hidden="true"></span><span>کاهش تماس‌های عاطفی واقعی و جایگزینی آن با ارتباط‌های صرفاً سطحی</span></li>
+          <li><span class="check-box" aria-hidden="true"></span><span>دشواری در نام‌گذاری دقیق حال هیجانی بدون ترجمه ذهنی به زبان دوم</span></li>
+        </ul>
+      </div>
+
+      <div class="score-guide">
+        <div class="score-tier">
+          <b class="tnum">۰ تا ۳ امتیاز</b>
+          فشار سازگاری محدود؛ پایش روتین خواب و ریکاوری کفایت می‌کند.
+        </div>
+        <div class="score-tier">
+          <b class="tnum">۴ تا ۷ امتیاز</b>
+          نشانه‌های تجمع بار آلوستاتیک؛ بررسی تخصصی در جلسه غربالگری مفید است.
+        </div>
+        <div class="score-tier">
+          <b class="tnum">۸ تا ۱۲ امتیاز</b>
+          الگوی شدید فرسایش شناختی-بدنی؛ ارزیابی ساختاری در Trial Therapy توصیه می‌شود.
+        </div>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top: 12px;">
+      <div class="callout-title">سلب مسئولیت غیرتشخیصی</div>
+      این چک‌لیست صرفاً یک ابزار خودارزیابی و غربالگری اولیه است و <strong>هیچ‌گونه تشخیص پزشکی یا روان‌پزشکی محسوب نمی‌شود</strong>. برای ارزیابی بالینی دقیق و رد علل پزشکی، مراجعه به متخصص سلامت روان یا پزشک ضروری است. در صورت بروز بحران حاد یا افکار آسیب به خود، با خطوط اورژانسی کشور محل اقامتتان تماس بگیرید.
+    </div>
+  </section>
+
+  <!-- 5. PRICING ARCHITECTURE -->
+  <section aria-labelledby="sec-pricing">
+    <h2 id="sec-pricing">ساختار شفاف جلسات و تعرفه‌ها</h2>
+    <p class="muted">
+      تعرفه‌ها ثابت و شفاف هستند و برای حفظ کیفیت بالینی هیچ تخفیفی زیر کف نرخ ارائه نمی‌شود.
+    </p>
+
+    <div class="pan-container">
+      <table>
+        <thead>
+          <tr>
+            <th>نوع جلسه</th>
+            <th>مدت و ماهیت</th>
+            <th>تک‌جلسه</th>
+            <th>پکیج ۴تایی</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>معارفه و غربالگری اولیه</td>
+            <td>۱۵ دقیقه · تأیید دستی</td>
+            <td>رایگان</td>
+            <td class="muted">&mdash;</td>
+          </tr>
+          <tr>
+            <td>جلسه اول (Trial Therapy)</td>
+            <td>۲ تا ۲.۵ ساعت · تشخیصی-مداخله‌ای</td>
+            <td><span class="price-ltr">$140 – $160</span></td>
+            <td class="muted">&mdash;</td>
+          </tr>
+          <tr>
+            <td>ادامه ۶۰ دقیقه هفتگی</td>
+            <td>درمان مستمر هفتگی</td>
+            <td><span class="price-ltr">$75</span></td>
+            <td><span class="price-ltr">$280</span></td>
+          </tr>
+          <tr>
+            <td>ادامه ۹۰ دقیقه دوهفته‌یکبار</td>
+            <td>فشرده‌تر با فاصله دوهفته‌ای</td>
+            <td><span class="price-ltr">$110</span></td>
+            <td class="muted">&mdash;</td>
+          </tr>
+          <tr>
+            <td>گزینه ۲ ساعته مداوم</td>
+            <td>جلسه عمیق و طولانی‌تر</td>
+            <td><span class="price-ltr">$130 – $150</span></td>
+            <td><span class="price-ltr">$500 – $560</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout callout--slate" style="margin-top: 14px;">
+      <div class="callout-title">شیوه پرداخت و ظرفیت فعال</div>
+      پرداخت از طریق پلتفرم واسط کارتی یا استیبل‌کوین (<strong>USDC / USDT</strong>) روی کیف پول جداگانه و پس از تأیید جلسه غربالگری انجام می‌شود (آدرس کیف پول هرگز در پیام اول ارسال نمی‌شود). ظرفیت فعال این برنامه هم‌اکنون <strong>۵ مراجع</strong> است.
+    </div>
+  </section>
+
+  <!-- 6. TRUST & CONFIDENTIALITY FAQ -->
+  <section aria-labelledby="sec-faq">
+    <h2 id="sec-faq">اعتماد، محرمانگی و پرسش‌های متداول</h2>
+    <div class="lumi-card" style="gap: 0; padding-block: 8px;">
+      <details class="lumi-fold" open>
+        <summary>
+          <span>آیا در فرم رزرو اولیه نیاز به ثبت نام واقعی یا ارسال مدارک هویتی است؟</span>
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="fold-body">
+          خیر. برای حفظ حریم خصوصی مراجعان خارج از کشور، در فرم اولیه می‌توانید از <strong>نام مستعار (Alias)</strong> استفاده کنید و در مرحله رزرو هیچ مدرک هویتی یا سند پزشکی حساسی دریافت نمی‌شود.
+        </div>
+      </details>
+
+      <details class="lumi-fold">
+        <summary>
+          <span>چرا جلسه به زبان فارسی (L1) حتی با وجود تسلط بر انگلیسی مؤثرتر است؟</span>
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="fold-body">
+          در کار بالینی روی هیجان‌های عمیق و دفاع‌های ناخودآگاه، استفاده از زبان دوم بخش مهمی از حافظه کاری را صرف ترجمه و ویرایش مفهومی می‌کند. زبان اول (L1) مسیر دسترسی مستقیم‌تری به تجربه هیجانی فراهم می‌کند؛ با رعایت آگاهانه مرز حرفه‌ای برای پیشگیری از همانندسازی افراطی.
+        </div>
+      </details>
+
+      <details class="lumi-fold">
+        <summary>
+          <span>جلسات روی چه بستری برگزار می‌شوند؟</span>
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="fold-body">
+          تمام جلسات به‌صورت آنلاین و اختصاصی روی <strong>Google Meet</strong> برگزار می‌شوند و هماهنگی زمان با منطقه زمانی محل اقامت شما در مرحله تأیید دستی انجام می‌گیرد.
+        </div>
+      </details>
+
+      <details class="lumi-fold">
+        <summary>
+          <span>در جلسه اول (Trial Therapy) دقیقاً چه اتفاقی می‌افتد؟</span>
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="fold-body">
+          برخلاف مصاحبه‌های صرفاً اطلاعات‌گیر، در جلسه ۲ تا ۲.۵ ساعته Trial Therapy هم‌زمان الگوی دفاع‌ها، مسیر تخلیه اضطراب در بدن و ظرفیت شما برای کار هیجانی بررسی و آزموده می‌شود تا در پایان جلسه، هر دو طرف ارزیابی روشن‌تری از تناسب این روش داشته باشند.
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 7. FINAL CTA -->
+  <section class="final-cta" aria-labelledby="sec-cta">
+    <h2 id="sec-cta" style="margin-bottom: 0;">شروع از یک گفت‌وگوی کوتاه و بی‌تعهد</h2>
+    <p class="muted" style="margin-bottom: 4px;">
+      جلسه ۱۵ دقیقه‌ای غربالگری برای بررسی تناسب موضوع شما با این چارچوب بالینی، پرسیدن سؤال‌ها درباره ساختار جلسات و هماهنگی زمان است. تأیید درخواست‌ها به‌صورت دستی انجام می‌شود.
+    </p>
+    <div class="cta-row">
+      <a class="cta-btn" href="https://vaghtyar.com/hamidhmk/رواندرمانی-خارج-از-ایران" target="_blank" rel="noopener noreferrer">
+        <span>ورود به صفحه رزرو وقت</span>
+        <span aria-hidden="true">&larr;</span>
+      </a>
+    </div>
+    <p class="cta-note">امکان ثبت نام مستعار · بدون نیاز به ارسال مدارک پزشکی در فرم اولیه</p>
+  </section>
+
+  <!-- SOURCES -->
+  <section aria-labelledby="sec-sources">
+    <h2 id="sec-sources">منابع و ارجاعات علمی</h2>
+    <ol class="sources">
+      <li><span class="ltr-cite">Pihlaja, M. et al. (2022). <em>Occupational Burnout Is Linked with Inefficient Executive Functioning, Elevated Average Heart Rate, and Decreased Physical Activity in Daily Life</em>. Brain Sciences, 12(12), 1723.</span> <a class="text-link" href="https://pubmed.ncbi.nlm.nih.gov/36552182/" target="_blank" rel="noopener noreferrer">PubMed</a></li>
+      <li><span class="ltr-cite">Hyndych, A. et al. (2025). <em>Culturally Adapted Mental Health Education Programs for Migrant Populations: A Scoping Review</em>.</span></li>
+      <li><span class="ltr-cite">Kaestner, R., Pearson, J. A., Keene, D., &amp; Geronimus, A. T. (2009). <em>Stress, Allostatic Load and Health of Mexican Immigrants</em>. Social Science Quarterly, 90(5), 1089–1111.</span> <a class="text-link" href="https://pubmed.ncbi.nlm.nih.gov/21165158/" target="_blank" rel="noopener noreferrer">PubMed</a></li>
+      <li><span class="ltr-cite">Bingham, B. A. et al. (2016). <em>The Association between Stress Measured by Allostatic Load Score and Physiologic Dysregulation in African Immigrants</em>. Frontiers in Public Health.</span> <a class="text-link" href="https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2016.00265/full" target="_blank" rel="noopener noreferrer">Frontiers</a></li>
+      <li><span class="ltr-cite">Murray, E. T. et al. (2021). <em>Race/Ethnicity, Immigrant Generation, and Physiological Dysregulation (Allostatic Load)</em>.</span></li>
+      <li><span class="ltr-cite">AL-Hamad, A. et al. (2025). <em>Ambiguous Loss Among Aging Migrants: A Concept Analysis</em>. Healthcare, 13(20), 2606.</span> <a class="text-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12562954/" target="_blank" rel="noopener noreferrer">PMC</a></li>
+      <li><span class="ltr-cite">Zipper-Weber, V. (2025). <em>Speaking the Self: How Native-Language Psychotherapy Enables Change in Refugees: A Person-Centered Perspective</em>. Healthcare, 13(15), 1920.</span> <a class="text-link" href="https://pubmed.ncbi.nlm.nih.gov/40805953/" target="_blank" rel="noopener noreferrer">PubMed</a></li>
+      <li><span class="ltr-cite">Derr, A. S. (2016). <em>Mental Health Service Use Among Immigrants in the United States</em>. Psychiatric Services, 67(3), 265–274.</span> <a class="text-link" href="https://pubmed.ncbi.nlm.nih.gov/26695493/" target="_blank" rel="noopener noreferrer">PubMed</a></li>
+      <li><span class="ltr-cite">لایه نظری: Rollo May (1969), <em>Love and Will</em>؛ و Laura E. Berk (چارچوب روان‌شناسی رشد طول عمر، با درنظر گرفتن محدودیت تعمیم نمونه‌های سالمند).</span></li>
+    </ol>
+  </section>
+
+  <footer class="page-foot">
+    این صفحه کاملاً ایستا، بدون اسکریپت ردیابی و فاقد کوکی‌های تبلیغاتی است و مستقیماً برای میزبانی رایگان روی Cloudflare Pages، Vercel یا GitHub Pages آماده شده است.
+  </footer>
+
+</main>
+</body>
+</html>
