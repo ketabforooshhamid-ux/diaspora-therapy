@@ -610,6 +610,23 @@ details.fold[open] > summary .fold-chev {
   line-height: 1.7;
   color: var(--ink-secondary);
 }
+.payment-clarity {
+  margin-top: 10px;
+  padding: 12px 16px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--border);
+  border-inline-start: 3px solid var(--slate);
+  background: var(--surface);
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: var(--ink-secondary);
+}
+.payment-clarity p {
+  margin: 0;
+}
+.payment-clarity p + p {
+  margin-top: 4px;
+}
 
 /* Full-Card Clickable Cross-Links */
 .crosslink-grid {
@@ -710,6 +727,13 @@ footer {
   gap: 10px;
 }
 </style>
+<!-- Optional privacy-friendly analytics (zero cookies, zero fake IDs).
+     Uncomment ONE line below and replace with your real site/domain ID:
+     Plausible:   <script defer data-domain="YOUR_DOMAIN" src="https://plausible.io/js/script.js"></script>
+     Umami:       <script defer src="YOUR_UMAMI_SCRIPT_URL" data-website-id="YOUR_WEBSITE_ID"></script>
+     GoatCounter: <script data-goatcounter="https://YOUR_SITE.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+     Custom POST: <script>window.DIASPORA_ANALYTICS_ENDPOINT = "https://YOUR_ENDPOINT/collect";</script>
+-->
 </head>
 <body>
 
@@ -719,7 +743,7 @@ footer {
       <span class="brand-dot" aria-hidden="true"></span>
       <span>روان‌درمانی فرسودگی مهاجرت</span>
     </a>
-    <a class="top-cta" href="https://vaghtyar.com/hamidhmk/رواندرمانی-خارج-از-ایران" target="_blank" rel="noopener noreferrer">
+    <a class="top-cta" href="https://vaghtyar.com/hamidhmk/رواندرمانی-خارج-از-ایران?utm_source=diaspora_lp&amp;utm_medium=cta&amp;utm_campaign=diaspora_2026&amp;utm_content=topbar" data-cta="topbar" target="_blank" rel="noopener noreferrer">
       <span>غربالگری رایگان ۱۵ دقیقه</span>
       <span aria-hidden="true">&larr;</span>
     </a>
@@ -739,7 +763,7 @@ footer {
       بررسی بالینی <strong>بار آلوستاتیک</strong>، <strong>احساس گناه بازمانده</strong> و <strong>افت کارکرد شناختی-بدنی</strong> در مهاجران ۶ ماه تا ۴ سال پس از جابه‌جایی؛ با رویکرد روان‌پویشی کوتاه‌مدت فشرده (ISTDP) و بدون برچسب‌زنی زودهنگام.
     </p>
     <div class="cta-group">
-      <a class="btn-primary" href="https://vaghtyar.com/hamidhmk/رواندرمانی-خارج-از-ایران" target="_blank" rel="noopener noreferrer">
+      <a class="btn-primary" href="https://vaghtyar.com/hamidhmk/رواندرمانی-خارج-از-ایران?utm_source=diaspora_lp&amp;utm_medium=cta&amp;utm_campaign=diaspora_2026&amp;utm_content=hero" data-cta="hero" target="_blank" rel="noopener noreferrer">
         <span>رزرو جلسه غربالگری رایگان (۱۵ دقیقه)</span>
         <span aria-hidden="true">&larr;</span>
       </a>
@@ -925,7 +949,7 @@ footer {
           <p id="plan-desc" style="font-size:14.5px; color:var(--ink-secondary); margin-bottom:14px;">
             ریتم استاندارد برای کار منظم و پیوسته روی تنظیم هیجانی، فشار شغلی و تعارض‌های پس از مهاجرت.
           </p>
-          <a class="btn-primary" href="https://vaghtyar.com/hamidhmk/رواندرمانی-خارج-از-ایران" target="_blank" rel="noopener noreferrer">
+          <a class="btn-primary" href="https://vaghtyar.com/hamidhmk/رواندرمانی-خارج-از-ایران?utm_source=diaspora_lp&amp;utm_medium=cta&amp;utm_campaign=diaspora_2026&amp;utm_content=pricing" data-cta="pricing" target="_blank" rel="noopener noreferrer">
             <span>رزرو غربالگری ۱۵ دقیقه</span>
             <span aria-hidden="true">&larr;</span>
           </a>
@@ -948,6 +972,11 @@ footer {
 
       <div class="payment-note">
         چون مراجعان خارج از ایران هستند، پرداخت جلسات به‌صورت دلاری یا با استیبل‌کوین (ارز دیجیتال) انجام می‌شود تا درگیر محدودیت‌های بانکی نشوید. قبل از شروع درمان، یک معارفه ۱۵ دقیقه‌ای رایگان داریم که حتی می‌توانید با نام مستعار بیایید. جلسه اول (ارزیابی ۲ تا ۲.۵ ساعته) ۱۴۰ تا ۱۶۰ دلار است؛ جلسات بعدی هفتگی ۶۰ دقیقه ۷۵ دلار (پکیج ۴ جلسه ۲۸۰ دلار) یا دوهفته‌یک‌بار ۹۰ دقیقه ۱۱۰ دلار.
+      </div>
+      <div class="payment-clarity" aria-label="جزئیات پرداخت دلاری و استیبل‌کوین">
+        <p>پرداخت جلسات با دلار (<span class="ltr">USD</span>) یا استیبل‌کوین تتر (<span class="ltr">USDT</span>) انجام می‌شود و نیازی به حساب یا کارت بانکی ایران نیست.</p>
+        <p>آدرس دقیق کیف‌پول و شبکه کم‌کارمزد مناسب (مثل <span class="ltr">TRC20</span> یا <span class="ltr">Arbitrum/Base</span>) روی صفحه عمومی قرار نمی‌گیرد.</p>
+        <p>این مشخصات بلافاصله بعد از جلسه معارفه ۱۵ دقیقه‌ای رایگان (حتی با نام مستعار) به‌صورت خصوصی برایتان ارسال می‌شود.</p>
       </div>
     </div>
   </section>
@@ -1044,7 +1073,7 @@ footer {
       جلسه ۱۵ دقیقه‌ای رایگان برای بررسی تناسب موضوع شما با این چارچوب، پرسیدن سؤال‌ها درباره ساختار جلسات و هماهنگی زمان است.
     </p>
     <div class="cta-group">
-      <a class="btn-primary" href="https://vaghtyar.com/hamidhmk/رواندرمانی-خارج-از-ایران" target="_blank" rel="noopener noreferrer">
+      <a class="btn-primary" href="https://vaghtyar.com/hamidhmk/رواندرمانی-خارج-از-ایران?utm_source=diaspora_lp&amp;utm_medium=cta&amp;utm_campaign=diaspora_2026&amp;utm_content=closing" data-cta="closing" target="_blank" rel="noopener noreferrer">
         <span>ورود به صفحه رزرو وقت</span>
         <span aria-hidden="true">&larr;</span>
       </a>
@@ -1070,7 +1099,7 @@ footer {
 
   <footer>
     <span>صفحه اختصاصی مراجعان فارسی‌زبان خارج از کشور — بدون ردیابی تبلیغاتی و کوکی.</span>
-    <span>رزرو اصلی: <a href="https://vaghtyar.com/hamidhmk/رواندرمانی-خارج-از-ایران" target="_blank" rel="noopener noreferrer" style="color:var(--slate-deep); text-decoration:none; border-bottom:1px dotted var(--slate);">vaghtyar.com</a></span>
+    <span>رزرو اصلی: <a href="https://vaghtyar.com/hamidhmk/رواندرمانی-خارج-از-ایران?utm_source=diaspora_lp&amp;utm_medium=cta&amp;utm_campaign=diaspora_2026&amp;utm_content=footer" data-cta="footer" target="_blank" rel="noopener noreferrer" style="color:var(--slate-deep); text-decoration:none; border-bottom:1px dotted var(--slate);">vaghtyar.com</a></span>
   </footer>
 
 </main>
@@ -1129,6 +1158,59 @@ footer {
       planPanel.style.animation = "";
     });
   });
+})();
+</script>
+<script>
+/* Privacy-friendly visit & CTA tracking hook (zero cookies, zero localStorage, zero fake IDs).
+ * Plug in Umami, Plausible, GoatCounter, GA4, or set window.DIASPORA_ANALYTICS_ENDPOINT in 1 line. */
+(function () {
+  "use strict";
+
+  var endpoint = window.DIASPORA_ANALYTICS_ENDPOINT || "";
+
+  function emit(name, payload) {
+    var detail = Object.assign(
+      {
+        event: name,
+        page: location.pathname,
+        referrer: document.referrer || "direct",
+        ts: new Date().toISOString()
+      },
+      payload || {}
+    );
+
+    window.dispatchEvent(new CustomEvent("diaspora:track", { detail: detail }));
+
+    if (window.umami && typeof window.umami.track === "function") {
+      try { window.umami.track(name, detail); } catch (_) {}
+    }
+    if (typeof window.plausible === "function") {
+      try { window.plausible(name, { props: detail }); } catch (_) {}
+    }
+    if (window.goatcounter && typeof window.goatcounter.count === "function") {
+      try { window.goatcounter.count({ path: name, event: true }); } catch (_) {}
+    }
+    if (typeof window.gtag === "function") {
+      try { window.gtag("event", name, detail); } catch (_) {}
+    }
+    if (endpoint && typeof navigator.sendBeacon === "function") {
+      try {
+        var blob = new Blob([JSON.stringify(detail)], { type: "application/json" });
+        navigator.sendBeacon(endpoint, blob);
+      } catch (_) {}
+    }
+  }
+
+  emit("lp_visit", { campaign: "diaspora_2026" });
+
+  document.addEventListener("click", function (e) {
+    var el = e.target && e.target.closest ? e.target.closest("[data-cta]") : null;
+    if (!el) return;
+    emit("cta_click", {
+      placement: el.getAttribute("data-cta"),
+      href: el.getAttribute("href") || ""
+    });
+  }, { passive: true });
 })();
 </script>
 </body>
