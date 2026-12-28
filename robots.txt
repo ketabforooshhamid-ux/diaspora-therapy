@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ketabforooshhamid-ux.github.io/diaspora-therapy/sitemap.xml
